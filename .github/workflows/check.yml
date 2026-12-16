@@ -56,14 +56,14 @@ jobs:
           echo "$PACKAGE $version pinned at sha512:$hex"
       - name: CodeRoot verify the SDK
         id: verify
-        uses: coderoot-eth/action@4367129c8915b9f6733044cb02d5a5adf8e301b3 # v1.2.0
+        uses: coderoot-eth/action@4ff66a475c88f2828ae530abb985e714c9b23cb7 # v1.2.1
         with:
           mode: verify
           hash: ${{ steps.sdk.outputs.hash }}
           fail-open: "false"
           fail-on: unregistered
       - name: CodeRoot check every dependency
-        uses: coderoot-eth/action@4367129c8915b9f6733044cb02d5a5adf8e301b3 # v1.2.0
+        uses: coderoot-eth/action@4ff66a475c88f2828ae530abb985e714c9b23cb7 # v1.2.1
         with:
           mode: check
           lockfile: package-lock.json
